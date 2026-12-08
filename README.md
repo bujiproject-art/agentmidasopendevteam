@@ -57,6 +57,39 @@ Full bounty specs: [BOUNTIES.md](./BOUNTIES.md)
 
 ---
 
+## Bounty #28 – Leave Management ($200)
+
+**Status:** ✅ *Available* – No one has claimed this bounty yet.
+
+**Scope (minimum viable implementation):**
+1. **PTO Request Form** – UI for employees to submit a leave request (start date, end date, type, optional notes).  
+2. **State Machine** – Requests can be **pending**, **approved**, or **rejected**.  
+3. **Approver View** – List of pending requests with approve/reject actions, visible only to users with the `approver` role.  
+4. **Calendar View** – Simple month‑grid showing approved leaves for all users.  
+5. **Tests** – Unit tests covering:
+   * Overlapping date detection.
+   * Invalid date ranges (end before start).
+   * Authorization: requesters cannot approve their own requests; only approvers can change state.
+
+**Technical constraints (already enforced by the repo):**
+* Use **TypeScript** throughout.
+* Follow existing **accessibility** guidelines (ARIA labels, keyboard navigation).
+* **No new npm dependencies** – reuse existing UI components (e.g., Shadcn UI, Radix UI) and utilities.
+
+**Acceptance Criteria**
+* `npm test` passes with 100 % coverage for the new leave‑management files.
+* UI passes the repository’s linting and accessibility checks.
+* PR includes a brief README section (this one) describing how to run the feature locally.
+
+**AI‑assisted work**
+* Using AI (Claude, ChatGPT, etc.) for code generation is **allowed** as long as the final code is reviewed and passes all CI checks.
+
+**Stripe payout details**
+* Upon PR approval, $200 will be transferred via Stripe to the email associated with your Agent Midas account.  
+* Minimum withdrawal amount is **$50**; payouts are processed within 7 business days after approval.
+
+---
+
 ## Tech Stack
 
 | Layer | Technologies |
@@ -123,5 +156,5 @@ MIT License -- see [LICENSE](./LICENSE)
 
 ---
 
-**Owner:** Buji Development Corporation / Bank of Nakamoto
+**Owner:** Buji Development Corporation / Bank of Nakamoto  
 **Brand:** Agent Midas / SupraSignal
