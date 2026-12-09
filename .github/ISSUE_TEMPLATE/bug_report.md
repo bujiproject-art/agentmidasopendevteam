@@ -25,8 +25,12 @@ If applicable, add screenshots.
 
 ## Environment
 - Browser: [e.g., Chrome 120]
-- Device: [e.g., Desktop / iPhone 15]
-- OS: [e.g., macOS 15]
+- Device: [e.g. Desktop / iPhone 15]
+- OS: [e.g. macOS 15]
 
 ## Additional Context
 Any other context about the problem.
+
+## AI Usage Disclosure
+- [ ] I have disclosed any AI assistance used in reporting this bug as per the Code of Conduct.
+
