@@ -26,3 +26,7 @@ Estimated completion date (max 14 days from claim).
 
 ## Previous Work
 Links to relevant prior work or portfolio (optional).
+
+## AI Usage Disclosure
+- [ ] I have disclosed any AI assistance used in this work as per the Code of Conduct.
+
