@@ -17,3 +17,7 @@ Any alternative solutions you've considered.
 
 ## Additional Context
 Mockups, examples, or other context.
+
+## AI Usage Disclosure
+- [ ] I have disclosed any AI assistance used in this feature request as per the Code of Conduct.
+
